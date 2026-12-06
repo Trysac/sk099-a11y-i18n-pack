@@ -1,6 +1,8 @@
 ---
 name: a11y-i18n-pack
 description: "Orchestrates frontend release readiness: i18n extraction audit, WCAG 2.2 and European Accessibility Act conformance report, and web performance budget, ordered so fixes do not conflict."
+metadata:
+  version: "1.0.0"
 ---
 
 # Accessibility and i18n pack (lite orchestrator)
@@ -12,6 +14,14 @@ Runs three audits in a fixed order and settles conflicts between their fixes. It
 - Preparing a site or app for the European market.
 - Localizing a site to other languages.
 - A full frontend quality pass: texts, accessibility, performance.
+
+## When NOT to use
+
+- Native mobile apps: use mobile-launch-pack.
+- Only one concern: call i18n-extraction-audit, eaa-wcag-conformance-report or web-perf-budget-review directly.
+- Legal sign-off on EAA conformance: the report is a draft, not legal advice.
+- Translating content: the pack audits readiness and does not translate.
+- Live site monitoring: the reviews run on files and exported reports.
 
 ## Flow
 
