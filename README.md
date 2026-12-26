@@ -16,6 +16,13 @@ Bundle: USD 29 instead of USD 36 for the three bought separately.
 
 Copy `skill/a11y-i18n-pack/` into your agent skills folder. The three component skills are installed separately by name; the full orchestrator with vendored pro versions is the paid pack.
 
+This skill is only a router: it decides which reviews apply and in what order, and holds none of their rules.
+Install the skills it calls, each from its own repository:
+
+- [i18n-extraction-audit](https://github.com/Trysac/sk067-i18n-extraction-audit)
+- [eaa-wcag-conformance-report](https://github.com/Trysac/sk066-eaa-wcag-conformance-report)
+- [web-perf-budget-review](https://github.com/Trysac/sk072-web-perf-budget-review)
+
 ## Usage
 
 1. Ask the agent to prepare the site for the European market or for localization.
